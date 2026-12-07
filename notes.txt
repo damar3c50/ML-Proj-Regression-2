@@ -1,0 +1,58 @@
+Problem Statement & Project Objectives
+1. Problem Statement
+Produksi tanaman di lingkungan greenhouse dipengaruhi oleh berbagai faktor, seperti kondisi lingkungan, jenis tanaman, varietas, pengairan, pemupukan, dan tingkat keparahan hama.
+Perbedaan kondisi tersebut dapat menyebabkan hasil produksi (crop yield) yang bervariasi. Tanpa analisis terhadap faktor-faktor tersebut, memperkirakan hasil panen secara akurat menjadi lebih sulit.
+Oleh karena itu, diperlukan pendekatan berbasis Machine Learning untuk mempelajari hubungan antara karakteristik tanaman, kondisi lingkungan, dan hasil produksi greenhouse.
+Project ini akan menggunakan dataset greenhouse crop yields untuk membangun model prediksi yang dapat memperkirakan hasil produksi tanaman berdasarkan informasi yang tersedia.
+
+2. Project Objectives
+Tujuan utama dari project ini adalah membangun model Machine Learning berbasis Regression untuk memprediksi hasil produksi tanaman (crop yield) dalam satuan kg/m² berdasarkan berbagai karakteristik tanaman dan kondisi greenhouse.
+
+Secara lebih spesifik, objectives project ini adalah:
+1. Analyze Factors Affecting Crop Yield
+   Menganalisis hubungan antara berbagai variabel dalam dataset, seperti temperatur, kelembapan, intensitas cahaya, CO₂, irigasi, pemupukan, pH tanah, dan tingkat keparahan hama terhadap hasil produksi tanaman.
+2. Develop a Regression Model
+    Mengembangkan model Regression yang mampu memprediksi yield_kg_per_m2 berdasarkan fitur-fitur yang tersedia dalam dataset.
+3. Evaluate Model Performance
+   Mengevaluasi performa model menggunakan metrik evaluasi Regression seperti MAE, RMSE, dan R² untuk mengetahui seberapa baik model dalam memprediksi hasil produksi.
+4. Identify Important Features
+   Mengidentifikasi fitur-fitur yang memiliki kontribusi penting terhadap prediksi hasil produksi tanaman.
+5. Improve Prediction Accuracy
+   Melakukan preprocessing, feature selection, dan hyperparameter tuning untuk meningkatkan kemampuan prediksi model.
+
+3. Dataset Understanding
+greenhouse_id -> Identitas atau nomor greenhouse tempat tanaman dibudidayakan. Digunakan untuk membedakan lingkungan atau fasilitas greenhouse.
+crop_type -> Jenis tanaman yang dibudidayakan, misalnya Tomato, Cucumber, dan jenis tanaman lainnya.
+variety -> Varietas atau jenis spesifik dari tanaman yang dibudidayakan. Contohnya Beefsteak untuk tanaman Tomat.
+planting_date -> Tanggal ketika tanaman mulai ditanam di greenhouse.
+harvest_date -> Tanggal ketika tanaman dipanen.
+days_to_maturity -> Jumlah hari yang dibutuhkan tanaman untuk mencapai tahap kematangan atau siap dipanen.
+avg_temperature_C -> Rata-rata temperatur lingkungan greenhouse selama periode pengamatan, dalam derajat Celsius.
+min_temperature_C -> Temperatur minimum yang tercatat selama periode pengamatan.
+max_temperature_C -> Temperatur maksimum yang tercatat selama periode pengamatan.
+humidity_percent -> Tingkat kelembapan udara di dalam greenhouse, dalam persentase (%).
+co2_ppm	Konsentrasi -> karbon dioksida (CO₂) di udara, dalam satuan parts per million (ppm).
+light_intensity_lux	-> Intensitas cahaya yang diterima tanaman, diukur dalam satuan lux.
+photoperiod_hours -> Durasi atau jumlah jam tanaman mendapatkan paparan cahaya dalam satu periode.
+irrigation_mm -> Jumlah atau tingkat pemberian air melalui sistem irigasi, diukur dalam satuan milimeter (mm).
+fertilizer_N_kg_ha -> Jumlah pupuk Nitrogen (N) yang diberikan kepada tanaman, dalam satuan kilogram per hektare (kg/ha).
+fertilizer_P_kg_ha -> Jumlah pupuk Fosfor (P) yang diberikan kepada tanaman, dalam satuan kilogram per hektare (kg/ha).
+fertilizer_K_kg_ha -> Jumlah pupuk Kalium (K) yang diberikan kepada tanaman, dalam satuan kilogram per hektare (kg/ha).
+pest_severity -> Tingkat keparahan serangan hama yang terjadi pada tanaman. Nilainya merepresentasikan tingkat serangan hama dalam dataset.
+soil_pH	Tingkat -> keasaman atau kebasaan tanah yang digunakan untuk membudidayakan tanaman.
+yield_kg_per_m2	-> Hasil produksi tanaman per satuan luas, diukur dalam kilogram per meter persegi (kg/m²).
+
+4. Expected Outcome
+    1. Memahami Hasil Prediksi Model
+        Memahami bagaimana model menghasilkan prediksi serta mengidentifikasi faktor-faktor yang berkontribusi terhadap hasil prediksi tersebut.
+    2. Mengidentifikasi Fitur yang Paling Berpengaruh
+        Mengetahui fitur-fitur yang memiliki kontribusi paling besar terhadap prediksi hasil produksi tanaman (crop yield).
+    3. Mengevaluasi Performa Model
+        Menghasilkan model dengan performa prediksi yang baik melalui evaluasi menggunakan metrik Regression, seperti MAE, RMSE, dan R².
+    4. Memperoleh Insight dari Data
+        Memahami pola dan hubungan antara kondisi lingkungan greenhouse, praktik pengelolaan pertanian, dan hasil produksi tanaman berdasarkan informasi yang terdapat dalam dataset.
+- Pada akhirnya, project ini diharapkan tidak hanya menghasilkan model Machine Learning dengan kemampuan prediksi yang baik, tetapi juga memberikan pemahaman mengenai bagaimana berbagai faktor berkontribusi terhadap hasil produksi tanaman di lingkungan greenhouse.
+
+Dengan demikian, project ini memiliki dua fokus utama:
+- Predictive Performance: Mengukur seberapa akurat model dalam memprediksi hasil produksi tanaman.
+- Model Interpretability: Memahami bagaimana model menghasilkan prediksi dan fitur apa saja yang paling berkontribusi terhadap hasil prediksi tersebut.
